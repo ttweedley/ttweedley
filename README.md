@@ -1,7 +1,7 @@
 # Thomas Tweedley
 
 ### Hi there! 
-*Mature student* tackling Cyber Security at Leeds Beckett. I already survived one Bachelor of Science degree, so naturally, I came back for more—this time to turn a long-standing habit of tinkering with home labs and networks into a proper qualification. Always up for study groups or a good hardware chat.
+*Mature student* tackling Cyber Security at Leeds Beckett. I already survived one Bachelor of Science degree, so naturally, I came back for more. This time, I'm turning a long-standing habit of tinkering with home labs and networks into a proper qualification. Always up for study groups or a good hardware chat.
 
 ## Skills
 * Hands-on systems building: running a headless Linux home server, Bash scripting, smart home automation, all built and set up myself.
